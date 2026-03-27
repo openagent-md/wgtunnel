@@ -19,7 +19,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"cdr.dev/slog/v3/sloggers/slogtest"
+	"dev.latticeruntime.com/slog/v3/sloggers/slogtest"
 	"github.com/openagent-md/wgtunnel/tunneld"
 	"github.com/openagent-md/wgtunnel/tunnelsdk"
 )

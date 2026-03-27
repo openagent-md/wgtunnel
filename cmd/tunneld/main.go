@@ -21,8 +21,8 @@ import (
 	"golang.org/x/sync/errgroup"
 	"golang.org/x/xerrors"
 
-	"cdr.dev/slog/v3"
-	"cdr.dev/slog/v3/sloggers/sloghuman"
+	"dev.latticeruntime.com/slog/v3"
+	"dev.latticeruntime.com/slog/v3/sloggers/sloghuman"
 	"github.com/openagent-md/wgtunnel/buildinfo"
 	"github.com/openagent-md/wgtunnel/tunneld"
 	"github.com/openagent-md/wgtunnel/tunnelsdk"

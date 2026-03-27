@@ -5,7 +5,7 @@ go 1.20
 replace github.com/tailscale/wireguard-go => github.com/openagent-md/wireguard-go v0.0.0-20240502122727-a4cb23ac736d
 
 require (
-	cdr.dev/slog/v3 v3.0.0-rc1
+	dev.latticeruntime.com/slog/v3 v3.0.1-rc1
 	github.com/go-chi/chi/v5 v5.0.10
 	github.com/go-chi/hostrouter v0.2.0
 	github.com/go-chi/httprate v0.7.4

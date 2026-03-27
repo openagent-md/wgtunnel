@@ -10,7 +10,7 @@ import (
 
 	"github.com/go-chi/httprate"
 
-	"cdr.dev/slog/v3"
+	"dev.latticeruntime.com/slog/v3"
 	"github.com/openagent-md/wgtunnel/tunneld/httpapi"
 	"github.com/openagent-md/wgtunnel/tunnelsdk"
 )
