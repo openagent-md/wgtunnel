@@ -6,7 +6,7 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"github.com/coder/wgtunnel/tunnelsdk"
+	"github.com/openagent-md/wgtunnel/tunnelsdk"
 )
 
 // Read decodes JSON from the HTTP request into the value provided.

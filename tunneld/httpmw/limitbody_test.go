@@ -9,7 +9,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/coder/wgtunnel/tunneld/httpmw"
+	"github.com/openagent-md/wgtunnel/tunneld/httpmw"
 )
 
 func TestLimitBody(t *testing.T) {

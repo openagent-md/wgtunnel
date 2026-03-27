@@ -12,8 +12,8 @@ import (
 	"github.com/tailscale/wireguard-go/device"
 	"golang.zx2c4.com/wireguard/wgctrl/wgtypes"
 
-	"github.com/coder/wgtunnel/tunneld"
-	"github.com/coder/wgtunnel/tunnelsdk"
+	"github.com/openagent-md/wgtunnel/tunneld"
+	"github.com/openagent-md/wgtunnel/tunnelsdk"
 )
 
 func Test_Option(t *testing.T) {

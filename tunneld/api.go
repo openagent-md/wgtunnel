@@ -20,9 +20,9 @@ import (
 	"go.opentelemetry.io/otel/trace"
 	"golang.org/x/xerrors"
 
-	"github.com/coder/wgtunnel/tunneld/httpapi"
-	"github.com/coder/wgtunnel/tunneld/httpmw"
-	"github.com/coder/wgtunnel/tunnelsdk"
+	"github.com/openagent-md/wgtunnel/tunneld/httpapi"
+	"github.com/openagent-md/wgtunnel/tunneld/httpmw"
+	"github.com/openagent-md/wgtunnel/tunnelsdk"
 )
 
 func (api *API) Router() http.Handler {

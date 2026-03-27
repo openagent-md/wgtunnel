@@ -23,9 +23,9 @@ import (
 
 	"cdr.dev/slog/v3"
 	"cdr.dev/slog/v3/sloggers/sloghuman"
-	"github.com/coder/wgtunnel/buildinfo"
-	"github.com/coder/wgtunnel/tunneld"
-	"github.com/coder/wgtunnel/tunnelsdk"
+	"github.com/openagent-md/wgtunnel/buildinfo"
+	"github.com/openagent-md/wgtunnel/tunneld"
+	"github.com/openagent-md/wgtunnel/tunnelsdk"
 )
 
 func main() {

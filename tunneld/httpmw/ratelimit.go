@@ -11,8 +11,8 @@ import (
 	"github.com/go-chi/httprate"
 
 	"cdr.dev/slog/v3"
-	"github.com/coder/wgtunnel/tunneld/httpapi"
-	"github.com/coder/wgtunnel/tunnelsdk"
+	"github.com/openagent-md/wgtunnel/tunneld/httpapi"
+	"github.com/openagent-md/wgtunnel/tunnelsdk"
 )
 
 type RateLimitConfig struct {

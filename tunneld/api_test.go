@@ -12,8 +12,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/coder/wgtunnel/tunneld"
-	"github.com/coder/wgtunnel/tunnelsdk"
+	"github.com/openagent-md/wgtunnel/tunneld"
+	"github.com/openagent-md/wgtunnel/tunnelsdk"
 )
 
 // Test for the compatibility endpoint which allows old tunnels to connect to

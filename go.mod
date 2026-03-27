@@ -1,8 +1,8 @@
-module github.com/coder/wgtunnel
+module github.com/openagent-md/wgtunnel
 
 go 1.20
 
-replace github.com/tailscale/wireguard-go => github.com/coder/wireguard-go v0.0.0-20240502122727-a4cb23ac736d
+replace github.com/tailscale/wireguard-go => github.com/openagent-md/wireguard-go v0.0.0-20240502122727-a4cb23ac736d
 
 require (
 	cdr.dev/slog/v3 v3.0.0-rc1
