@@ -19,7 +19,7 @@ import (
 	"golang.org/x/xerrors"
 	"golang.zx2c4.com/wireguard/wgctrl/wgtypes"
 
-	"dev.latticeruntime.com/slog/v3"
+	"github.com/openagent-md/slog/v3"
 )
 
 // TunnelPort is the port in the virtual wireguard network stack that the

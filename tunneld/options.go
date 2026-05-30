@@ -14,7 +14,7 @@ import (
 	"github.com/tailscale/wireguard-go/device"
 	"golang.org/x/xerrors"
 
-	"dev.latticeruntime.com/slog/v3"
+	"github.com/openagent-md/slog/v3"
 	"github.com/openagent-md/wgtunnel/tunnelsdk"
 )
 

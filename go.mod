@@ -5,7 +5,6 @@ go 1.20
 replace github.com/tailscale/wireguard-go => github.com/openagent-md/wireguard-go v0.0.0-20240502122727-a4cb23ac736d
 
 require (
-	dev.latticeruntime.com/slog/v3 v3.0.1-rc1
 	github.com/go-chi/chi/v5 v5.0.10
 	github.com/go-chi/hostrouter v0.2.0
 	github.com/go-chi/httprate v0.7.4
@@ -44,6 +43,7 @@ require (
 	github.com/mattn/go-runewidth v0.0.15 // indirect
 	github.com/muesli/reflow v0.3.0 // indirect
 	github.com/muesli/termenv v0.15.2 // indirect
+	github.com/openagent-md/slog/v3 v3.0.0-20260530084309-de33bf70e2e4
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/rivo/uniseg v0.4.4 // indirect
 	github.com/russross/blackfriday/v2 v2.1.0 // indirect
